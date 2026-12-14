@@ -3,7 +3,7 @@ extends "res://addons/_lib/singleton/src/singleton_base.gd" #! ext Singletons.Ba
 
 const SignalBus = preload("res://addons/_lib/signal_bus/src/signal_bus.gd")
 
-#! gdp-strip-cast PE_STRIP_CAST_SCRIPT
+#! gdp-strip-cast PE_STRIP_CAST_SCRIPT, SignalBus
 const PE_STRIP_CAST_SCRIPT = preload("res://addons/_lib/signal_bus/src/signal_bus_singleton.gd")
 
 static func get_singleton_name() -> String:
